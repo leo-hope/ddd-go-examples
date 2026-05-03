@@ -303,3 +303,4 @@ func (r *Repository) Remove(p *domainproduct.Product) error {
 * [Alibaba COLA](https://github.com/alibaba/COLA)
 * [AxonFramework](https://github.com/AxonFramework/AxonFramework)
 * [ddd-go（核心库）](https://github.com/leo-hope/ddd-go)
+* Java 版本 [ddd](https://github.com/leo-hope/ddd)
